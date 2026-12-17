@@ -2,7 +2,7 @@
 
 ## Olá! Eu sou Diego Francisco da Silva
 
-🎓 Sou estudante de **Bacharelado em Engenharia de Software** na **UNINTEGRAÇÃO – Centro Universitário**, atualmente em transição de carreira para a área de tecnologia. Concluí o primeiro ano da graduação e tenho interesse em **Desenvolvimento Web Front-end**, **UI/UX**, **Python** e **Inteligência Artificial Generativa**.
+🎓 Sou estudante de **Bacharelado em Engenharia de Software** na **UNINTEGRAÇÃO – Centro Universitário**, atualmente em transição de carreira para a área de tecnologia. Concluí o primeiro ano da graduação e tenho interesse em **Desenvolvimento Web**, **UI/UX**, **Python** e **Inteligência Artificial Generativa**.
 
 💻 Tenho conhecimentos em **HTML, CSS, JavaScript, Lógica de Programação, Git e GitHub** e **Design de Interfaces com Figma - UX/UI**.
 Criei um site institucional e um perfil no Instagram para divulgar meus projetos e serviços de desenvolvimento web.
@@ -13,7 +13,7 @@ Criei um site institucional e um perfil no Instagram para divulgar meus projetos
 - **Engenharia de IA Generativa**, com foco em aplicações práticas;
 - **Banco de dados**, incluindo fundamentos e uso em projetos.
 
-🎯 Estou em busca de uma oportunidade de **estágio ou posição júnior** na área de tecnologia, especialmente em **Desenvolvimento Web Front-End**.
+🎯 Estou em busca de uma oportunidade de **estágio ou posição júnior** na área de tecnologia, especialmente em **Desenvolvimento Web**.
 Também tenho interesse em oportunidades relacionadas a interfaces digitais e projetos web.
 
 🌱 Minha trajetória profissional de mais de 20 anos como instrutor de prática veicular fortaleceu competências como comunicação, didática, disciplina, organização, responsabilidade e relacionamento interpessoal — habilidades que levo comigo para a área de tecnologia.
