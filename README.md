@@ -1,22 +1,25 @@
 ##
 
-## Olá ! Eu sou o Diego Francisco da Silva.  👋 🤗
+## Olá! Eu sou Diego Francisco da Silva
 
-🎓 Sou estudante de Engenharia de Software — Bacharelado na UNINTEGRAÇÃO - CENTRO UNIVERSITÁRIO, MARINGÁ – PR (24553) — EAD, em transição de carreira para a área de tecnologia, com foco em Desenvolvimento Web Front-End, Design de Interfaces, Python e Inteligência Artificial Generativa.
+🎓 Sou estudante de **Bacharelado em Engenharia de Software** na **UNINTEGRAÇÃO – Centro Universitário**, atualmente em transição de carreira para a área de tecnologia. Concluí o primeiro ano da graduação e tenho interesse em **Desenvolvimento Web Front-end**, **UI/UX**, **Python** e **Inteligência Artificial Generativa**.
 
-💼 Atuo como freelancer no desenvolvimento de landing pages, clones de sites, interfaces web responsivas e pequenos projetos digitais, aplicando conhecimentos de HTML, CSS, JavaScript, Git - GitHub e Figma Design UX-UI.
+💻 Tenho conhecimentos em **HTML, CSS, JavaScript, Lógica de Programação, Git e GitHub** e **Design de Interfaces com Figma - UX/UI**.
+Criei um site institucional e um perfil no Instagram para divulgar meus projetos e serviços de desenvolvimento web.
 
-📚 Atualmente, estou ampliando minha formação por meio de cursos na Udemy, estudando:
+📚 Atualmente, estou estudando:
 
-Python, do nível básico ao avançado;
-Design de interfaces no Figma, com foco na criação de interfaces web completas;
-Engenharia de IA Generativa, com foco na aplicação prática da Inteligência Artificial em projetos e soluções digitais.
+- **Python**, do básico ao avançado;
+- **Engenharia de IA Generativa**, com foco em aplicações práticas;
+- **Banco de dados**, incluindo fundamentos e uso em projetos.
 
-🎯 Também estou em busca de uma oportunidade profissional — estágio, CLT ou trabalho home office — na área de Desenvolvimento Web Front-End, onde eu possa continuar evoluindo tecnicamente e contribuir com dedicação, responsabilidade e comprometimento.
+🎯 Estou em busca de uma oportunidade de **estágio ou posição júnior** na área de tecnologia, especialmente em **Desenvolvimento Web Front-End**.
+Também tenho interesse em oportunidades relacionadas a interfaces digitais e projetos web.
 
-🌱 Estou sempre buscando aprender novas tecnologias, desenvolver projetos práticos e transformar conhecimento em soluções funcionais e úteis.
+🌱 Minha trajetória profissional de mais de 20 anos como instrutor de prática veicular fortaleceu competências como comunicação, didática, disciplina, organização, responsabilidade e relacionamento interpessoal — habilidades que levo comigo para a área de tecnologia.
 
-🤝 Estou aberto a colaborações, parcerias e oportunidades profissionais em projetos de tecnologia, desenvolvimento web e soluções digitais.
+🤝 Gosto de aprender, desenvolver projetos práticos e transformar conhecimentos em soluções funcionais.
+Estou aberto a colaborações e oportunidades profissionais em tecnologia.
 
 📫 Entre em contato comigo.
 
